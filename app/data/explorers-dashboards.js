@@ -95,6 +95,11 @@ export const metrics = [
 		link: 'https://bitcoin.clarkmoody.com/dashboard/',
 		description: 'Bitcoin & LN metrics',
 	},
+	{
+		title: 'GigaBTC',
+		link: 'https://gigabtc.app/',
+		description: 'Bitcoin analytics, open quantile forecasts, Dynamic DCA & treasuries',
+	},
 ]
 
 export const offlineBitcoin = [

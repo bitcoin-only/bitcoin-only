@@ -133,4 +133,9 @@ export const services = [
 		link: 'https://blockstream.com/satellite/',
 		description: 'Blockchain satellite service',
 	},
+	{
+		title: 'SatWire',
+		link: 'https://satwire.io/',
+		description: 'Publish OP_RETURN messages, images & SHA-256 timestamps via Lightning or on-chain',
+	},
 ]
